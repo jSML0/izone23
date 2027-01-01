@@ -202,3 +202,13 @@ h2{text-wrap:balance}
   .site-header,.hero-actions,.cta,.site-footer{display:none}
   body{background:#fff;color:#000}
 }
+
+/* Header clearance fix: fixed header (logo + blur) must never clip page eyebrows */
+.site-header{padding-block:.8rem}
+.logo{width:clamp(64px,7vw,88px)}
+.page-shell{padding-top:max(10.5rem,17vh)}
+.eyebrow{line-height:1.55;padding-top:.15rem}
+@media(max-width:720px){
+  .page-shell{padding-top:8.5rem}
+  .logo{width:58px}
+}
