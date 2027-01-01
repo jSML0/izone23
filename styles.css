@@ -227,3 +227,6 @@ h2{text-wrap:balance}
 .ghost-btn::before{transform:translateY(102%)}
 .ghost-btn:hover::before,.ghost-btn:focus-visible::before{transform:translateY(0)}
 .hero-meta{margin-top:2.8rem}
+
+/* Standard footer: quick-access links only, left-justified on every page */
+.site-footer{justify-content:flex-start;text-align:left}
