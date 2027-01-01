@@ -212,3 +212,12 @@ h2{text-wrap:balance}
   .page-shell{padding-top:8.5rem}
   .logo{width:58px}
 }
+
+/* Consistent typography clearance: Antonio caps need generous line boxes site-wide */
+.eyebrow,.site-nav a,.tab,.ghost-btn,.card h3,.meta-list li span:first-child,.form-group label{
+  line-height:1.75;
+  overflow:visible;
+}
+.eyebrow{padding-top:.35em}
+.site-nav a{padding-top:.85rem;padding-bottom:.85rem}
+.tab,.ghost-btn{padding-top:1rem;padding-bottom:1rem}
