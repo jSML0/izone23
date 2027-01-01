@@ -221,3 +221,9 @@ h2{text-wrap:balance}
 .eyebrow{padding-top:.35em}
 .site-nav a{padding-top:.85rem;padding-bottom:.85rem}
 .tab,.ghost-btn{padding-top:1rem;padding-bottom:1rem}
+
+/* Button fill must stay clipped inside the button; never overflow into following text */
+.ghost-btn,.tab{overflow:hidden}
+.ghost-btn::before{transform:translateY(102%)}
+.ghost-btn:hover::before,.ghost-btn:focus-visible::before{transform:translateY(0)}
+.hero-meta{margin-top:2.8rem}
